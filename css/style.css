@@ -1,0 +1,277 @@
+
+/* GENERAL */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: whitesmoke;
+    font-family: Arial, sans-serif;
+    color: darkslategray;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* HEADER */
+.header {
+    background-color: darkslategray;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.header h1 {
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+.header p {
+    color: beige;
+}
+
+/* NAVIGATION */
+.navigation {
+    background-color: beige;
+    text-align: center;
+    padding: 18px;
+}
+
+.navigation a {
+    color: darkslategray;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+}
+
+.navigation a:hover {
+    color: sienna;
+}
+
+/* GENERAL CONTENT */
+.content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 40px;
+    align-items: center;
+    background-color: white;
+    padding: 50px;
+    margin: 30px auto;
+}
+
+.intro h2 {
+    font-size: 38px;
+    color: darkslategray;
+}
+
+.intro h3 {
+    color: sienna;
+}
+
+.intro p {
+    line-height: 1.8;
+    color: dimgray;
+}
+
+.button {
+    display: inline-block;
+    background-color: sienna;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    margin-top: 15px;
+    border-radius: 4px;
+}
+
+.button:hover {
+    background-color: darkslategray;
+}
+
+.profile img {
+    width: 100%;
+    max-width: 300px;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    margin: auto;
+}
+
+/* EDUCATION */
+.education-page {
+    background-color: white;
+    padding: 45px;
+    margin: 30px auto;
+}
+
+.education-heading {
+    text-align: left;
+    margin-bottom: 35px;
+}
+
+.education-heading h2 {
+    color: darkslategray;
+    font-size: 34px;
+}
+
+.education-heading p {
+    color: dimgray;
+    line-height: 1.7;
+}
+
+.education-card {
+    background-color: beige;
+    padding: 25px;
+    margin: 25px 0;
+    max-width: 750px;
+    border-left: 5px solid sienna;
+}
+
+.education-card h3 {
+    color: darkslategray;
+}
+
+.education-card h4 {
+    color: sienna;
+    font-weight: normal;
+}
+
+.education-card p {
+    color: dimgray;
+    line-height: 1.7;
+}
+
+.education-year {
+    color: sienna;
+    font-weight: bold;
+}
+
+.skills {
+    margin-top: 45px;
+}
+
+.skills h2 {
+    color: darkslategray;
+}
+
+.skills ul {
+    color: dimgray;
+    line-height: 2;
+}
+
+/* GALLERY */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 30px auto;
+}
+
+.gallery-item {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.gallery-image {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+/* CONTACT */
+.contact-page {
+    background-color: white;
+    padding: 45px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.contact-page h2 {
+    color: darkslategray;
+    font-size: 34px;
+}
+
+.contact-intro {
+    color: dimgray;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 750px;
+    margin: auto;
+}
+
+.contact-box {
+    background-color: beige;
+    padding: 25px;
+    border-bottom: 4px solid sienna;
+}
+
+.contact-box h3 {
+    color: darkslategray;
+}
+
+.contact-box p {
+    color: dimgray;
+}
+
+.contact-box a {
+    color: sienna;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-box a:hover {
+    color: darkslategray;
+    text-decoration: underline;
+}
+
+.contact-note {
+    margin-top: 35px;
+    color: dimgray;
+}
+
+/* FOOTER */
+.footer {
+    background-color: darkslategray;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+    .container {
+        width: 95%;
+    }
+
+    .content {
+        grid-template-columns: 1fr;
+        padding: 25px;
+    }
+
+    .navigation a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .education-page,
+    .contact-page {
+        padding: 25px;
+    }
+
+    .gallery-container,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
